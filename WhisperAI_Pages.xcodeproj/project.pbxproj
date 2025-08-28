@@ -1,0 +1,554 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		B95F83D72E5FE7ED006FF196 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B95F83BD2E5FE7EB006FF196 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B95F83C42E5FE7EB006FF196;
+			remoteInfo = WhisperAI_Pages;
+		};
+		B95F83E12E5FE7ED006FF196 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B95F83BD2E5FE7EB006FF196 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B95F83C42E5FE7EB006FF196;
+			remoteInfo = WhisperAI_Pages;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		B95F83C52E5FE7EB006FF196 /* WhisperAI_Pages.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WhisperAI_Pages.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B95F83D62E5FE7ED006FF196 /* WhisperAI_PagesTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WhisperAI_PagesTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B95F83E02E5FE7ED006FF196 /* WhisperAI_PagesUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WhisperAI_PagesUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		B95F83C72E5FE7EB006FF196 /* WhisperAI_Pages */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = WhisperAI_Pages;
+			sourceTree = "<group>";
+		};
+		B95F83D92E5FE7ED006FF196 /* WhisperAI_PagesTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = WhisperAI_PagesTests;
+			sourceTree = "<group>";
+		};
+		B95F83E32E5FE7ED006FF196 /* WhisperAI_PagesUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = WhisperAI_PagesUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B95F83C22E5FE7EB006FF196 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B95F83D32E5FE7ED006FF196 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B95F83DD2E5FE7ED006FF196 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B95F83BC2E5FE7EB006FF196 = {
+			isa = PBXGroup;
+			children = (
+				B95F83C72E5FE7EB006FF196 /* WhisperAI_Pages */,
+				B95F83D92E5FE7ED006FF196 /* WhisperAI_PagesTests */,
+				B95F83E32E5FE7ED006FF196 /* WhisperAI_PagesUITests */,
+				B95F83C62E5FE7EB006FF196 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B95F83C62E5FE7EB006FF196 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B95F83C52E5FE7EB006FF196 /* WhisperAI_Pages.app */,
+				B95F83D62E5FE7ED006FF196 /* WhisperAI_PagesTests.xctest */,
+				B95F83E02E5FE7ED006FF196 /* WhisperAI_PagesUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B95F83C42E5FE7EB006FF196 /* WhisperAI_Pages */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B95F83EA2E5FE7ED006FF196 /* Build configuration list for PBXNativeTarget "WhisperAI_Pages" */;
+			buildPhases = (
+				B95F83C12E5FE7EB006FF196 /* Sources */,
+				B95F83C22E5FE7EB006FF196 /* Frameworks */,
+				B95F83C32E5FE7EB006FF196 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				B95F83C72E5FE7EB006FF196 /* WhisperAI_Pages */,
+			);
+			name = WhisperAI_Pages;
+			packageProductDependencies = (
+			);
+			productName = WhisperAI_Pages;
+			productReference = B95F83C52E5FE7EB006FF196 /* WhisperAI_Pages.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B95F83D52E5FE7ED006FF196 /* WhisperAI_PagesTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B95F83ED2E5FE7ED006FF196 /* Build configuration list for PBXNativeTarget "WhisperAI_PagesTests" */;
+			buildPhases = (
+				B95F83D22E5FE7ED006FF196 /* Sources */,
+				B95F83D32E5FE7ED006FF196 /* Frameworks */,
+				B95F83D42E5FE7ED006FF196 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B95F83D82E5FE7ED006FF196 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B95F83D92E5FE7ED006FF196 /* WhisperAI_PagesTests */,
+			);
+			name = WhisperAI_PagesTests;
+			packageProductDependencies = (
+			);
+			productName = WhisperAI_PagesTests;
+			productReference = B95F83D62E5FE7ED006FF196 /* WhisperAI_PagesTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		B95F83DF2E5FE7ED006FF196 /* WhisperAI_PagesUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B95F83F02E5FE7ED006FF196 /* Build configuration list for PBXNativeTarget "WhisperAI_PagesUITests" */;
+			buildPhases = (
+				B95F83DC2E5FE7ED006FF196 /* Sources */,
+				B95F83DD2E5FE7ED006FF196 /* Frameworks */,
+				B95F83DE2E5FE7ED006FF196 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B95F83E22E5FE7ED006FF196 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B95F83E32E5FE7ED006FF196 /* WhisperAI_PagesUITests */,
+			);
+			name = WhisperAI_PagesUITests;
+			packageProductDependencies = (
+			);
+			productName = WhisperAI_PagesUITests;
+			productReference = B95F83E02E5FE7ED006FF196 /* WhisperAI_PagesUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B95F83BD2E5FE7EB006FF196 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					B95F83C42E5FE7EB006FF196 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					B95F83D52E5FE7ED006FF196 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = B95F83C42E5FE7EB006FF196;
+					};
+					B95F83DF2E5FE7ED006FF196 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = B95F83C42E5FE7EB006FF196;
+					};
+				};
+			};
+			buildConfigurationList = B95F83C02E5FE7EB006FF196 /* Build configuration list for PBXProject "WhisperAI_Pages" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B95F83BC2E5FE7EB006FF196;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B95F83C62E5FE7EB006FF196 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B95F83C42E5FE7EB006FF196 /* WhisperAI_Pages */,
+				B95F83D52E5FE7ED006FF196 /* WhisperAI_PagesTests */,
+				B95F83DF2E5FE7ED006FF196 /* WhisperAI_PagesUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B95F83C32E5FE7EB006FF196 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B95F83D42E5FE7ED006FF196 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B95F83DE2E5FE7ED006FF196 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B95F83C12E5FE7EB006FF196 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B95F83D22E5FE7ED006FF196 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B95F83DC2E5FE7ED006FF196 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B95F83D82E5FE7ED006FF196 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B95F83C42E5FE7EB006FF196 /* WhisperAI_Pages */;
+			targetProxy = B95F83D72E5FE7ED006FF196 /* PBXContainerItemProxy */;
+		};
+		B95F83E22E5FE7ED006FF196 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B95F83C42E5FE7EB006FF196 /* WhisperAI_Pages */;
+			targetProxy = B95F83E12E5FE7ED006FF196 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		B95F83E82E5FE7ED006FF196 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B95F83E92E5FE7ED006FF196 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		B95F83EB2E5FE7ED006FF196 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = WhisperAI_Pages/WhisperAI_Pages.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"WhisperAI_Pages/Preview Content\"";
+				DEVELOPMENT_TEAM = 263TW79J5N;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "enb.WhisperAI-Pages";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		B95F83EC2E5FE7ED006FF196 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = WhisperAI_Pages/WhisperAI_Pages.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"WhisperAI_Pages/Preview Content\"";
+				DEVELOPMENT_TEAM = 263TW79J5N;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "enb.WhisperAI-Pages";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		B95F83EE2E5FE7ED006FF196 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 263TW79J5N;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "enb.WhisperAI-PagesTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WhisperAI_Pages.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WhisperAI_Pages";
+			};
+			name = Debug;
+		};
+		B95F83EF2E5FE7ED006FF196 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 263TW79J5N;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "enb.WhisperAI-PagesTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WhisperAI_Pages.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WhisperAI_Pages";
+			};
+			name = Release;
+		};
+		B95F83F12E5FE7ED006FF196 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 263TW79J5N;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "enb.WhisperAI-PagesUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = WhisperAI_Pages;
+			};
+			name = Debug;
+		};
+		B95F83F22E5FE7ED006FF196 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 263TW79J5N;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "enb.WhisperAI-PagesUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = WhisperAI_Pages;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B95F83C02E5FE7EB006FF196 /* Build configuration list for PBXProject "WhisperAI_Pages" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B95F83E82E5FE7ED006FF196 /* Debug */,
+				B95F83E92E5FE7ED006FF196 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B95F83EA2E5FE7ED006FF196 /* Build configuration list for PBXNativeTarget "WhisperAI_Pages" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B95F83EB2E5FE7ED006FF196 /* Debug */,
+				B95F83EC2E5FE7ED006FF196 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B95F83ED2E5FE7ED006FF196 /* Build configuration list for PBXNativeTarget "WhisperAI_PagesTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B95F83EE2E5FE7ED006FF196 /* Debug */,
+				B95F83EF2E5FE7ED006FF196 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B95F83F02E5FE7ED006FF196 /* Build configuration list for PBXNativeTarget "WhisperAI_PagesUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B95F83F12E5FE7ED006FF196 /* Debug */,
+				B95F83F22E5FE7ED006FF196 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B95F83BD2E5FE7EB006FF196 /* Project object */;
+}
